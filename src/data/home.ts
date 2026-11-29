@@ -1,10 +1,27 @@
 import { getRandomImage } from "../utils/getRandomImage";
+import cozyagain from "../assets/images/profiles/cozyagain.jpg";
 
 export const categories = ["Maimai", "音楽", "日常"];
 
 export const videos = [
   {
     id: "1",
+    title: "Cozy again",
+    channel: {
+      name: "LuLuTube",
+      id: "LuLuTube",
+      profileUrl: getRandomImage(),
+    },
+    views: 20261130,
+    postedAt: new Date("2026-11-30"),
+    duration: 176,
+    thumbnailUrl: cozyagain,
+    videoUrl: "https://youtu.be/NiJJ3ab4z70",
+    description:
+      "誕生日おめでとう\n\nlyrics:\n\nIt's our favorite time of the day\nJump in bed right away\nI come closer while we watch your phone\n\nYou've got the zoomies\nTell me you're pretty thirsty\nSo I get up and grab us some drinks\n\nI will tuck you in\nAs you give me a kiss (I'm on the clouds)\n\nAnd I'll scratch your back\nAs we listen to the rain\n(La la la la) Cozy again",
+  },
+  {
+    id: "2",
     title: "I'm a believer",
     channel: {
       name: "LuLuTube",
@@ -20,7 +37,7 @@ export const videos = [
       "Special day. Feeling very Shreky.\nしばらくページが落ちていたみたいけどなおせてよかった。 ",
   },
   {
-    id: "2",
+    id: "3",
     title: "Gone gone gone (amazing Spider-Man 2の曲)",
     channel: {
       name: "LuLuTube",
@@ -35,7 +52,7 @@ export const videos = [
     description: "Spider-man Brand new day 見たかな。一緒に見たかったな",
   },
   {
-    id: "3",
+    id: "4",
     title: "I thought i saw your face today",
     channel: {
       name: "LuLuTube",
@@ -50,7 +67,7 @@ export const videos = [
     description: "スパイダーマンありがとうね",
   },
   {
-    id: "4",
+    id: "5",
     title: "Until I Found You (sing-along)",
     channel: {
       name: "LuLuTube",
@@ -65,7 +82,7 @@ export const videos = [
     description: "一緒に歌ってくれるかな。鼻歌でもなんでも",
   },
   {
-    id: "5",
+    id: "6",
     title: "25 21",
     channel: {
       name: "LuLuTube",
@@ -80,7 +97,7 @@ export const videos = [
     description: "Mai Hee Do",
   },
   {
-    id: "6",
+    id: "7",
     title: "Those eyes (one take)",
     channel: {
       name: "LuLuTube",
@@ -95,7 +112,7 @@ export const videos = [
     description: `今回はちょっとミス多いかも。それでも想いは伝わっているかな。Just one take. Otherwise 近所迷惑で部屋から追い出される`,
   },
   {
-    id: "7",
+    id: "8",
     title: "Happy birthday (1 take)",
     channel: {
       name: "LuLuTube",
@@ -111,7 +128,7 @@ export const videos = [
       "大事な人に誕生日おめでとう！Just one take. Otherwise 近所迷惑で部屋から追い出される",
   },
   {
-    id: "8",
+    id: "9",
     title: "Mai solo",
     channel: {
       name: "LuLuTube",
@@ -126,7 +143,7 @@ export const videos = [
     description: "前略お母、パーフェクトな女だ",
   },
   {
-    id: "9",
+    id: "10",
     title: "Mai solo (2)",
     channel: {
       name: "LuLuTube",
@@ -141,7 +158,7 @@ export const videos = [
     description: "Go get them girl!",
   },
   {
-    id: "10",
+    id: "11",
     title: "Can't help falling in love (1 take only)",
     channel: {
       name: "LuLuTube",
@@ -156,7 +173,7 @@ export const videos = [
     description: "Just one take. Otherwise 近所迷惑で部屋から追い出される",
   },
   {
-    id: "11",
+    id: "12",
     title: "Brave Heart",
     channel: {
       name: "LuLuTube",
@@ -171,7 +188,7 @@ export const videos = [
     description: "CHAMA NENEM!!",
   },
   {
-    id: "12",
+    id: "13",
     title: "Mareyo",
     channel: {
       name: "LuLuTube",
@@ -186,7 +203,7 @@ export const videos = [
     description: "マレヨ！",
   },
   {
-    id: "13",
+    id: "14",
     title: "Sniff sniff",
     channel: {
       name: "LuLuTube",
@@ -201,7 +218,7 @@ export const videos = [
     description: "jkjkjkjkjkkjkjkkkk",
   },
   {
-    id: "14",
+    id: "15",
     title: "Brave Heart (2)",
     channel: {
       name: "LuLuTube",
@@ -216,7 +233,7 @@ export const videos = [
     description: "SHOW ME YOUR BRAVE HEART!!",
   },
   {
-    id: "15",
+    id: "16",
     title: "Manyanya",
     channel: {
       name: "LuLuTube",
